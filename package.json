@@ -1,0 +1,39 @@
+{
+  "name": "@ilmversity/csvimport-module",
+  "version": "1.0.0",
+  "description": "Advanced CSV/Excel import module with intelligent column matching for Ilmversity portal",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "echo 'Build script for csvimport module'",
+    "test": "echo 'Test script for csvimport module'"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-router": "^7.6.0",
+    "react-bootstrap": "2.10.9",
+    "bootstrap": "5.3.5",
+    "formik": "2.4.6",
+    "yup": "^1.6.1",
+    "react-intl": "^6.8.0",
+    "react-redux": "^9.1.0",
+    "react-toastify": "^11.0.5",
+    "lodash": "^4.17.21"
+  },
+  "peerDependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "keywords": [
+    "react",
+    "csv",
+    "excel",
+    "import",
+    "data-import",
+    "column-mapping",
+    "ilmversity",
+    "school-management"
+  ],
+  "author": "Ilmversity Team",
+  "license": "MIT"
+}
